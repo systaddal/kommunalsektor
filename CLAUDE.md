@@ -21,6 +21,7 @@
 - Podkastfeeden har berre omslaget til podkasten, ikkje bilete per episode. Datoar til klientkomponentar blir skrivne på serveren, fordi ikkje alle nettlesarar kan nynorske månadsnamn.
 - `src/app/ss/layout.tsx` set eigen tittelmal (`absolute` + `template`) så fanetittelen ikkje arvar «— KommunalSektor».
 - Lenkjer internt i `/ss` går gjennom `SSLenke`, som handterer domeneomskrivinga.
+- Partnarsida (`/ss/partnarar`) viser dokument av typen `ssPartnar`. Ho gir 404 til første person er publisert, står ikkje i menyen, og lenkja frå Folka kjem først då. Repoet og datasettet er opne: ingen namn i koden, og publiser berre personar der «Samtykke» er Ja i Notion-databasen «Fagleg nettverk og partnarar».
 - Sanity MCP kan ikkje laste opp binære bilete. Bilete går via `/studio`.
 - `create_documents` lagar kladdar. Hugs `publish_documents` etterpå.
 - Kontaktskjemaet sender til HubSpot (portal 147587677, EU).

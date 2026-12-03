@@ -49,6 +49,10 @@ function ssStructure(S: StructureBuilder) {
             .documentId("fe9bc38a-3ffb-4fde-a381-53fc3c32c843"),
         ),
       S.documentTypeListItem("ssTema").title("Tema"),
+      S.listItem()
+        .title("Partnarsida")
+        .child(S.document().schemaType("ssPartnarPage").documentId("ssPartnarPage")),
+      S.documentTypeListItem("ssPartnar").title("Partnarar og fagpersonar"),
     ]);
 }
 

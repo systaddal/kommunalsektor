@@ -6,6 +6,8 @@ import aboutPage from "./aboutPage";
 import ssHomepage from "./ssHomepage";
 import ssFolkPage from "./ssFolkPage";
 import ssTema from "./ssTema";
+import ssPartnar from "./ssPartnar";
+import ssPartnarPage from "./ssPartnarPage";
 import podcastSettings from "./podcastSettings";
 import fellesskapPage from "./fellesskapPage";
 import siteSettings from "./siteSettings";
@@ -22,4 +24,6 @@ export const schemaTypes = [
   ssHomepage,
   ssFolkPage,
   ssTema,
+  ssPartnar,
+  ssPartnarPage,
 ];
