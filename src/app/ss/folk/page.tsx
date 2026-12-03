@@ -56,9 +56,9 @@ async function getSSFolkPage(): Promise<SSFolkPage | null> {
 
 export default async function FolkPage() {
   const data = await getSSFolkPage();
-  // Lenkja til partnarsida kjem først når nokon er publisert der.
+  // Lenkja til partnarsida kjem først når «Lenkje frå Folka» er slått på i Studio.
   const partnarar: number = await client.fetch(
-    `count(*[_type == "ssPartnar"])`,
+    `select(*[_type == "ssPartnarPage"][0].synleg == true => count(*[_type == "ssPartnar"]), 0)`,
     {},
     { next: { revalidate: 60 } },
   );

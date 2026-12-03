@@ -16,6 +16,8 @@ const STANDARD = {
 export const metadata: Metadata = {
   title: STANDARD.overskrift,
   description: "Fagpersonane og praksispartnarane Selseng & Systaddal står saman med.",
+  // Utkast: sida skal ikkje finnast i søk før «Synleg» er slått på i Studio og denne linja er teken ut.
+  robots: { index: false, follow: false },
   openGraph: {
     title: `${STANDARD.overskrift} — Selseng & Systaddal`,
     url: "https://selsengsystaddal.no/partnarar",
